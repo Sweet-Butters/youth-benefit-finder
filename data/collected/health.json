@@ -989,8 +989,8 @@
      "error": null
     },
     "certi": {
-     "fetched": 120,
-     "kept": 59,
+     "fetched": 128,
+     "kept": 65,
      "error": null
     },
     "report": {
@@ -1014,8 +1014,8 @@
      "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 583230 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/"
     },
     "bizinfo": {
-     "fetched": 45,
-     "kept": 45,
+     "fetched": 46,
+     "kept": 46,
      "error": null
     },
     "kstartup": {
@@ -1029,23 +1029,23 @@
      "error": null
     },
     "contestkorea": {
-     "fetched": 211,
-     "kept": 177,
+     "fetched": 238,
+     "kept": 199,
      "error": null
     },
     "thinkgood": {
-     "fetched": 234,
-     "kept": 204,
+     "fetched": 237,
+     "kept": 206,
      "error": null
     },
     "wevity": {
-     "fetched": 234,
-     "kept": 231,
+     "fetched": 241,
+     "kept": 238,
      "error": null
     },
     "linkareer": {
-     "fetched": 344,
-     "kept": 332,
+     "fetched": 354,
+     "kept": 342,
      "error": null
     }
    }

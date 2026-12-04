@@ -9,7 +9,7 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 3.4
+   "seconds": 3.5
   },
   "kosaf": {
    "label": "한국장학재단 학자금지원정보",
@@ -19,17 +19,17 @@
    "review": 146,
    "dropped": 8,
    "error": null,
-   "seconds": 9.6
+   "seconds": 8.7
   },
   "certi": {
    "label": "청소년활동 인증프로그램",
-   "fetched": 120,
-   "kept": 59,
-   "general": 55,
+   "fetched": 128,
+   "kept": 65,
+   "general": 61,
    "review": 0,
-   "dropped": 61,
+   "dropped": 63,
    "error": null,
-   "seconds": 51.7
+   "seconds": 63.2
   },
   "report": {
    "label": "청소년활동 신고프로그램",
@@ -39,7 +39,7 @@
    "review": 8,
    "dropped": 11,
    "error": null,
-   "seconds": 8.4
+   "seconds": 6.5
   },
   "volunteer": {
    "label": "청소년 자원봉사 (두볼)",
@@ -49,7 +49,7 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 220.4
+   "seconds": 210.4
   },
   "gov24": {
    "label": "보조금24 공공서비스",
@@ -59,7 +59,7 @@
    "review": 0,
    "dropped": 0,
    "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)",
-   "seconds": 7.2
+   "seconds": 7.3
   },
   "vms1365": {
    "label": "1365 자원봉사 (청소년 가능)",
@@ -69,17 +69,17 @@
    "review": 0,
    "dropped": 0,
    "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 583230 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/",
-   "seconds": 13.9
+   "seconds": 14.8
   },
   "bizinfo": {
    "label": "기업마당 창업 지원 (청년)",
-   "fetched": 45,
-   "kept": 45,
-   "general": 45,
+   "fetched": 46,
+   "kept": 46,
+   "general": 46,
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 4.8
+   "seconds": 6.5
   },
   "kstartup": {
    "label": "K-Startup 창업 지원 (청소년·청년)",
@@ -89,7 +89,7 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 44.9
+   "seconds": 47.9
   },
   "allcon": {
    "label": "올콘 공모전",
@@ -99,71 +99,71 @@
    "review": 5,
    "dropped": 1,
    "error": null,
-   "seconds": 30.5
+   "seconds": 30.8
   },
   "contestkorea": {
    "label": "콘테스트코리아 공모전",
-   "fetched": 211,
-   "kept": 177,
-   "general": 177,
-   "review": 33,
+   "fetched": 238,
+   "kept": 199,
+   "general": 199,
+   "review": 38,
    "dropped": 1,
    "error": null,
-   "seconds": 18.1
+   "seconds": 25.8
   },
   "thinkgood": {
    "label": "씽굿 공모전",
-   "fetched": 234,
-   "kept": 204,
-   "general": 204,
-   "review": 30,
+   "fetched": 237,
+   "kept": 206,
+   "general": 206,
+   "review": 31,
    "dropped": 0,
    "error": null,
-   "seconds": 44.7
+   "seconds": 46.6
   },
   "wevity": {
    "label": "위비티 공모전",
-   "fetched": 234,
-   "kept": 231,
-   "general": 231,
+   "fetched": 241,
+   "kept": 238,
+   "general": 238,
    "review": 3,
    "dropped": 0,
    "error": null,
-   "seconds": 28.6
+   "seconds": 28.0
   },
   "linkareer": {
    "label": "링커리어 공모전",
-   "fetched": 344,
-   "kept": 332,
-   "general": 332,
+   "fetched": 354,
+   "kept": 342,
+   "general": 342,
    "review": 12,
    "dropped": 0,
    "error": null,
-   "seconds": 25.6
+   "seconds": 25.9
   }
  },
- "total": 6977,
- "review": 237,
+ "total": 6875,
+ "review": 243,
  "jev": {
-  "requests": 78,
-  "ok": 78,
+  "requests": 54,
+  "ok": 54,
   "retries": 0,
   "errors": {},
   "latencyMs": {
-   "p50": 38,
-   "p95": 76,
-   "mean": 43
+   "p50": 39,
+   "p95": 83,
+   "mean": 46
   },
-  "inputTokens": 40631,
-  "costUsd": 0.001707,
+  "inputTokens": 28094,
+  "costUsd": 0.00118,
   "models": {
-   "jev-1.14.0": 78
+   "jev-1.14.0": 54
   },
-  "asked": 78,
+  "asked": 54,
   "failed": 0,
-  "cached": 4569,
+  "cached": 4649,
   "outcomes": {
-   "agreed": 4636,
+   "agreed": 4692,
    "dropped": 8,
    "rescued": 3
   }
