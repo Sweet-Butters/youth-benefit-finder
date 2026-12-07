@@ -1,5 +1,5 @@
 {
- "runDate": "2026-12-06",
+ "runDate": "2026-12-07",
  "sources": {
   "qnet": {
    "label": "큐넷 시험일정",
@@ -9,7 +9,7 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 4.3
+   "seconds": 5.0
   },
   "kosaf": {
    "label": "한국장학재단 학자금지원정보",
@@ -19,17 +19,17 @@
    "review": 146,
    "dropped": 8,
    "error": null,
-   "seconds": 9.9
+   "seconds": 9.1
   },
   "certi": {
    "label": "청소년활동 인증프로그램",
-   "fetched": 99,
-   "kept": 50,
-   "general": 47,
+   "fetched": 97,
+   "kept": 49,
+   "general": 46,
    "review": 0,
-   "dropped": 49,
+   "dropped": 48,
    "error": null,
-   "seconds": 46.2
+   "seconds": 47.2
   },
   "report": {
    "label": "청소년활동 신고프로그램",
@@ -39,17 +39,17 @@
    "review": 8,
    "dropped": 11,
    "error": null,
-   "seconds": 6.8
+   "seconds": 9.6
   },
   "volunteer": {
    "label": "청소년 자원봉사 (두볼)",
-   "fetched": 58,
-   "kept": 58,
-   "general": 51,
+   "fetched": 56,
+   "kept": 56,
+   "general": 50,
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 230.8
+   "seconds": 302.1
   },
   "gov24": {
    "label": "보조금24 공공서비스",
@@ -59,7 +59,7 @@
    "review": 0,
    "dropped": 0,
    "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)",
-   "seconds": 7.5
+   "seconds": 7.4
   },
   "vms1365": {
    "label": "1365 자원봉사 (청소년 가능)",
@@ -68,8 +68,8 @@
    "general": 0,
    "review": 0,
    "dropped": 0,
-   "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 522554 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/",
-   "seconds": 14.3
+   "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 503669 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/",
+   "seconds": 15.5
   },
   "bizinfo": {
    "label": "기업마당 창업 지원 (청년)",
@@ -79,7 +79,7 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 14.5
+   "seconds": 29.4
   },
   "kstartup": {
    "label": "K-Startup 창업 지원 (청소년·청년)",
@@ -89,83 +89,83 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 52.9
+   "seconds": 53.5
   },
   "allcon": {
    "label": "올콘 공모전",
-   "fetched": 72,
-   "kept": 67,
-   "general": 67,
+   "fetched": 69,
+   "kept": 64,
+   "general": 64,
    "review": 4,
    "dropped": 1,
    "error": null,
-   "seconds": 28.1
+   "seconds": 28.3
   },
   "contestkorea": {
    "label": "콘테스트코리아 공모전",
-   "fetched": 219,
-   "kept": 181,
-   "general": 181,
-   "review": 37,
+   "fetched": 215,
+   "kept": 180,
+   "general": 180,
+   "review": 34,
    "dropped": 1,
    "error": null,
-   "seconds": 22.5
+   "seconds": 20.9
   },
   "thinkgood": {
    "label": "씽굿 공모전",
-   "fetched": 222,
-   "kept": 193,
-   "general": 193,
+   "fetched": 211,
+   "kept": 182,
+   "general": 182,
    "review": 29,
    "dropped": 0,
    "error": null,
-   "seconds": 50.5
+   "seconds": 55.0
   },
   "wevity": {
    "label": "위비티 공모전",
-   "fetched": 233,
-   "kept": 230,
-   "general": 230,
+   "fetched": 227,
+   "kept": 224,
+   "general": 224,
    "review": 3,
    "dropped": 0,
    "error": null,
-   "seconds": 33.0
+   "seconds": 36.7
   },
   "linkareer": {
    "label": "링커리어 공모전",
-   "fetched": 336,
-   "kept": 324,
-   "general": 324,
+   "fetched": 320,
+   "kept": 308,
+   "general": 308,
    "review": 12,
    "dropped": 0,
    "error": null,
-   "seconds": 27.1
+   "seconds": 25.1
   }
  },
- "total": 6922,
- "review": 239,
+ "total": 6889,
+ "review": 236,
  "jev": {
-  "requests": 10,
-  "ok": 10,
+  "requests": 18,
+  "ok": 18,
   "retries": 0,
   "errors": {},
   "latencyMs": {
-   "p50": 104,
-   "p95": 180,
-   "mean": 104
+   "p50": 57,
+   "p95": 109,
+   "mean": 61
   },
-  "inputTokens": 5140,
-  "costUsd": 0.000216,
+  "inputTokens": 9073,
+  "costUsd": 0.000381,
   "models": {
-   "jev-1.14.0": 10
+   "jev-1.14.0": 18
   },
-  "asked": 10,
+  "asked": 18,
   "failed": 0,
-  "cached": 4574,
+  "cached": 4522,
   "outcomes": {
-   "agreed": 4573,
+   "agreed": 4530,
    "dropped": 8,
-   "rescued": 3
+   "rescued": 2
   }
  }
 }
