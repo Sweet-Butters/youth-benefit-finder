@@ -1,81 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-11-28",
-   "sources": {
-    "qnet": {
-     "fetched": 625,
-     "kept": 625,
-     "error": null
-    },
-    "kosaf": {
-     "fetched": 2657,
-     "kept": 2503,
-     "error": null
-    },
-    "certi": {
-     "fetched": 144,
-     "kept": 67,
-     "error": null
-    },
-    "report": {
-     "fetched": 19,
-     "kept": 0,
-     "error": null
-    },
-    "volunteer": {
-     "fetched": 87,
-     "kept": 87,
-     "error": null
-    },
-    "gov24": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)"
-    },
-    "vms1365": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "ParseError: not well-formed (invalid token): line 1, column 359050"
-    },
-    "bizinfo": {
-     "fetched": 41,
-     "kept": 41,
-     "error": null
-    },
-    "kstartup": {
-     "fetched": 2,
-     "kept": 2,
-     "error": null
-    },
-    "allcon": {
-     "fetched": 100,
-     "kept": 91,
-     "error": null
-    },
-    "contestkorea": {
-     "fetched": 260,
-     "kept": 224,
-     "error": null
-    },
-    "thinkgood": {
-     "fetched": 267,
-     "kept": 237,
-     "error": null
-    },
-    "wevity": {
-     "fetched": 274,
-     "kept": 270,
-     "error": null
-    },
-    "linkareer": {
-     "fetched": 399,
-     "kept": 384,
-     "error": null
-    }
-   }
-  },
-  {
    "date": "2026-11-29",
    "sources": {
     "qnet": {
@@ -1046,6 +971,81 @@
     "linkareer": {
      "fetched": 329,
      "kept": 315,
+     "error": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "sources": {
+    "qnet": {
+     "fetched": 625,
+     "kept": 625,
+     "error": null
+    },
+    "kosaf": {
+     "fetched": 2657,
+     "kept": 2503,
+     "error": null
+    },
+    "certi": {
+     "fetched": 71,
+     "kept": 39,
+     "error": null
+    },
+    "report": {
+     "fetched": 19,
+     "kept": 0,
+     "error": null
+    },
+    "volunteer": {
+     "fetched": 40,
+     "kept": 40,
+     "error": null
+    },
+    "gov24": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)"
+    },
+    "vms1365": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 422673 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/"
+    },
+    "bizinfo": {
+     "fetched": 30,
+     "kept": 30,
+     "error": null
+    },
+    "kstartup": {
+     "fetched": 4,
+     "kept": 4,
+     "error": null
+    },
+    "allcon": {
+     "fetched": 80,
+     "kept": 74,
+     "error": null
+    },
+    "contestkorea": {
+     "fetched": 222,
+     "kept": 189,
+     "error": null
+    },
+    "thinkgood": {
+     "fetched": 197,
+     "kept": 176,
+     "error": null
+    },
+    "wevity": {
+     "fetched": 229,
+     "kept": 226,
+     "error": null
+    },
+    "linkareer": {
+     "fetched": 324,
+     "kept": 310,
      "error": null
     }
    }
