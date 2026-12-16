@@ -989,8 +989,8 @@
      "error": null
     },
     "certi": {
-     "fetched": 65,
-     "kept": 31,
+     "fetched": 72,
+     "kept": 37,
      "error": null
     },
     "report": {
@@ -999,8 +999,8 @@
      "error": null
     },
     "volunteer": {
-     "fetched": 36,
-     "kept": 36,
+     "fetched": 39,
+     "kept": 39,
      "error": null
     },
     "gov24": {
@@ -1011,7 +1011,7 @@
     "vms1365": {
      "fetched": 0,
      "kept": 0,
-     "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 406049 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/"
+     "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 378728 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/"
     },
     "bizinfo": {
      "fetched": 29,
@@ -1024,28 +1024,28 @@
      "error": null
     },
     "allcon": {
-     "fetched": 75,
-     "kept": 70,
+     "fetched": 77,
+     "kept": 72,
      "error": null
     },
     "contestkorea": {
-     "fetched": 215,
-     "kept": 181,
+     "fetched": 236,
+     "kept": 200,
      "error": null
     },
     "thinkgood": {
-     "fetched": 198,
-     "kept": 175,
+     "fetched": 210,
+     "kept": 186,
      "error": null
     },
     "wevity": {
-     "fetched": 201,
-     "kept": 199,
+     "fetched": 211,
+     "kept": 209,
      "error": null
     },
     "linkareer": {
-     "fetched": 310,
-     "kept": 295,
+     "fetched": 324,
+     "kept": 309,
      "error": null
     }
    }
