@@ -1,5 +1,5 @@
 {
- "runDate": "2026-12-19",
+ "runDate": "2026-12-20",
  "sources": {
   "qnet": {
    "label": "큐넷 시험일정",
@@ -19,17 +19,17 @@
    "review": 146,
    "dropped": 8,
    "error": null,
-   "seconds": 13.3
+   "seconds": 13.2
   },
   "certi": {
    "label": "청소년활동 인증프로그램",
-   "fetched": 57,
-   "kept": 25,
-   "general": 24,
+   "fetched": 42,
+   "kept": 20,
+   "general": 19,
    "review": 0,
-   "dropped": 32,
+   "dropped": 22,
    "error": null,
-   "seconds": 32.1
+   "seconds": 21.7
   },
   "report": {
    "label": "청소년활동 신고프로그램",
@@ -39,17 +39,17 @@
    "review": 8,
    "dropped": 11,
    "error": null,
-   "seconds": 8.5
+   "seconds": 8.8
   },
   "volunteer": {
    "label": "청소년 자원봉사 (두볼)",
-   "fetched": 22,
-   "kept": 22,
-   "general": 20,
+   "fetched": 19,
+   "kept": 19,
+   "general": 17,
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 161.7
+   "seconds": 164.0
   },
   "gov24": {
    "label": "보조금24 공공서비스",
@@ -59,7 +59,7 @@
    "review": 0,
    "dropped": 0,
    "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)",
-   "seconds": 7.2
+   "seconds": 7.3
   },
   "vms1365": {
    "label": "1365 자원봉사 (청소년 가능)",
@@ -68,8 +68,8 @@
    "general": 0,
    "review": 0,
    "dropped": 0,
-   "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 229578 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/",
-   "seconds": 14.3
+   "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 198476 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/",
+   "seconds": 14.5
   },
   "bizinfo": {
    "label": "기업마당 창업 지원 (청년)",
@@ -79,7 +79,7 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 10.8
+   "seconds": 10.4
   },
   "kstartup": {
    "label": "K-Startup 창업 지원 (청소년·청년)",
@@ -89,81 +89,81 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 53.1
+   "seconds": 48.6
   },
   "allcon": {
    "label": "올콘 공모전",
-   "fetched": 81,
-   "kept": 76,
-   "general": 76,
+   "fetched": 73,
+   "kept": 69,
+   "general": 69,
    "review": 3,
-   "dropped": 2,
+   "dropped": 1,
    "error": null,
-   "seconds": 25.9
+   "seconds": 25.1
   },
   "contestkorea": {
    "label": "콘테스트코리아 공모전",
-   "fetched": 227,
-   "kept": 195,
-   "general": 195,
-   "review": 32,
+   "fetched": 223,
+   "kept": 192,
+   "general": 192,
+   "review": 31,
    "dropped": 0,
    "error": null,
-   "seconds": 146.0
+   "seconds": 14.1
   },
   "thinkgood": {
    "label": "씽굿 공모전",
-   "fetched": 218,
-   "kept": 189,
-   "general": 189,
+   "fetched": 216,
+   "kept": 187,
+   "general": 187,
    "review": 27,
    "dropped": 2,
    "error": null,
-   "seconds": 75.5
+   "seconds": 31.7
   },
   "wevity": {
    "label": "위비티 공모전",
-   "fetched": 210,
-   "kept": 207,
-   "general": 207,
+   "fetched": 212,
+   "kept": 209,
+   "general": 209,
    "review": 3,
    "dropped": 0,
    "error": null,
-   "seconds": 165.8
+   "seconds": 30.5
   },
   "linkareer": {
    "label": "링커리어 공모전",
-   "fetched": 350,
-   "kept": 337,
-   "general": 337,
-   "review": 13,
+   "fetched": 348,
+   "kept": 336,
+   "general": 336,
+   "review": 12,
    "dropped": 0,
    "error": null,
-   "seconds": 29.0
+   "seconds": 24.9
   }
  },
- "total": 6268,
- "review": 232,
+ "total": 6190,
+ "review": 230,
  "jev": {
-  "requests": 50,
-  "ok": 50,
+  "requests": 7,
+  "ok": 7,
   "retries": 0,
   "errors": {},
   "latencyMs": {
-   "p50": 82,
-   "p95": 146,
-   "mean": 86
+   "p50": 170,
+   "p95": 176,
+   "mean": 140
   },
-  "inputTokens": 25679,
-  "costUsd": 0.001079,
+  "inputTokens": 3496,
+  "costUsd": 0.000147,
   "models": {
-   "jev-1.14.0": 50
+   "jev-1.14.0": 7
   },
-  "asked": 50,
+  "asked": 7,
   "failed": 0,
-  "cached": 4446,
+  "cached": 4457,
   "outcomes": {
-   "agreed": 4480,
+   "agreed": 4448,
    "dropped": 9,
    "rescued": 7
   }
