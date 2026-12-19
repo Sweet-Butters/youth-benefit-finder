@@ -1,5 +1,5 @@
 {
- "runDate": "2026-12-18",
+ "runDate": "2026-12-19",
  "sources": {
   "qnet": {
    "label": "큐넷 시험일정",
@@ -9,7 +9,7 @@
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 5.7
+   "seconds": 5.2
   },
   "kosaf": {
    "label": "한국장학재단 학자금지원정보",
@@ -19,15 +19,15 @@
    "review": 146,
    "dropped": 8,
    "error": null,
-   "seconds": 13.6
+   "seconds": 13.3
   },
   "certi": {
    "label": "청소년활동 인증프로그램",
-   "fetched": 64,
-   "kept": 33,
-   "general": 32,
+   "fetched": 57,
+   "kept": 25,
+   "general": 24,
    "review": 0,
-   "dropped": 31,
+   "dropped": 32,
    "error": null,
    "seconds": 32.1
   },
@@ -39,17 +39,17 @@
    "review": 8,
    "dropped": 11,
    "error": null,
-   "seconds": 9.6
+   "seconds": 8.5
   },
   "volunteer": {
    "label": "청소년 자원봉사 (두볼)",
-   "fetched": 45,
-   "kept": 45,
-   "general": 42,
+   "fetched": 22,
+   "kept": 22,
+   "general": 20,
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 173.6
+   "seconds": 161.7
   },
   "gov24": {
    "label": "보조금24 공공서비스",
@@ -59,7 +59,7 @@
    "review": 0,
    "dropped": 0,
    "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)",
-   "seconds": 7.4
+   "seconds": 7.2
   },
   "vms1365": {
    "label": "1365 자원봉사 (청소년 가능)",
@@ -68,14 +68,14 @@
    "general": 0,
    "review": 0,
    "dropped": 0,
-   "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 307572 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/",
-   "seconds": 14.2
+   "error": "RuntimeError: vms1365: no endpoint answered: not well-formed (invalid token): line 1, column 229578 | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (403 Client Error: Forbidden for url: https://apis.data.go.kr/1741000/volunteerPartcptnService/",
+   "seconds": 14.3
   },
   "bizinfo": {
    "label": "기업마당 창업 지원 (청년)",
-   "fetched": 28,
-   "kept": 28,
-   "general": 28,
+   "fetched": 24,
+   "kept": 24,
+   "general": 24,
    "review": 0,
    "dropped": 0,
    "error": null,
@@ -83,87 +83,87 @@
   },
   "kstartup": {
    "label": "K-Startup 창업 지원 (청소년·청년)",
-   "fetched": 3,
-   "kept": 3,
-   "general": 3,
+   "fetched": 6,
+   "kept": 6,
+   "general": 6,
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 46.0
+   "seconds": 53.1
   },
   "allcon": {
    "label": "올콘 공모전",
-   "fetched": 77,
-   "kept": 72,
-   "general": 72,
+   "fetched": 81,
+   "kept": 76,
+   "general": 76,
    "review": 3,
    "dropped": 2,
    "error": null,
-   "seconds": 26.1
+   "seconds": 25.9
   },
   "contestkorea": {
    "label": "콘테스트코리아 공모전",
-   "fetched": 238,
-   "kept": 204,
-   "general": 204,
-   "review": 33,
-   "dropped": 1,
+   "fetched": 227,
+   "kept": 195,
+   "general": 195,
+   "review": 32,
+   "dropped": 0,
    "error": null,
-   "seconds": 39.4
+   "seconds": 146.0
   },
   "thinkgood": {
    "label": "씽굿 공모전",
    "fetched": 218,
-   "kept": 192,
-   "general": 192,
-   "review": 24,
+   "kept": 189,
+   "general": 189,
+   "review": 27,
    "dropped": 2,
    "error": null,
-   "seconds": 33.5
+   "seconds": 75.5
   },
   "wevity": {
    "label": "위비티 공모전",
    "fetched": 210,
-   "kept": 208,
-   "general": 208,
-   "review": 2,
+   "kept": 207,
+   "general": 207,
+   "review": 3,
    "dropped": 0,
    "error": null,
-   "seconds": 132.3
+   "seconds": 165.8
   },
   "linkareer": {
    "label": "링커리어 공모전",
-   "fetched": 353,
-   "kept": 338,
-   "general": 338,
-   "review": 15,
+   "fetched": 350,
+   "kept": 337,
+   "general": 337,
+   "review": 13,
    "dropped": 0,
    "error": null,
-   "seconds": 27.6
+   "seconds": 29.0
   }
  },
- "total": 6342,
- "review": 231,
+ "total": 6268,
+ "review": 232,
  "jev": {
-  "requests": 64,
-  "ok": 64,
+  "requests": 50,
+  "ok": 50,
   "retries": 0,
   "errors": {},
   "latencyMs": {
    "p50": 82,
-   "p95": 138,
-   "mean": 87
+   "p95": 146,
+   "mean": 86
   },
-  "inputTokens": 32490,
-  "costUsd": 0.001365,
+  "inputTokens": 25679,
+  "costUsd": 0.001079,
   "models": {
-   "jev-1.14.0": 64
+   "jev-1.14.0": 50
   },
-  "asked": 64,
+  "asked": 50,
   "failed": 0,
-  "cached": 4473,
+  "cached": 4446,
   "outcomes": {
-   "agreed": 4521,
+   "agreed": 4480,
    "dropped": 9,
    "rescued": 7
   }
