@@ -1,81 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-12-08",
-   "sources": {
-    "qnet": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B490007/qualExamSchd/getQualExamSchdList?numOfRows=50&pageNo=1&dataFormat=json&implYy=2026&qualgbCd=T&jmCd=7910&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7e61e2fd7980>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))"
-    },
-    "kosaf": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: GET failed after 3 tries: https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000007668278&fileDetailSn=1&insertDataPrcus=N (HTTPSConnectionPool(host='www.data.go.kr', port=443): Max retries exceeded with url: /cmm/cmm/fileDownload.do?atchFileId=FILE_000000007668278&fileDetailSn=1&insertDataPrcus=N (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.data.go.kr', port=443) at 0x7e61e30638f0>, 'Connection to www.data.go.kr timed out. (connect timeout=90)')))"
-    },
-    "certi": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/1383000/YouthActivInfoCertiSrvc2/getCertiProgrmList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1383000/YouthActivInfoCertiSrvc2/getCertiProgrmList?pageNo=1&numOfRows=500&sido=%EC%84%9C%EC%9A%B8&sdate=20261208&edate=20270308&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7e61e2fd7830>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))"
-    },
-    "report": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B552713/svc002/getYthActvtyRprtPrgmTrFcltyInfo (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552713/svc002/getYthActvtyRprtPrgmTrFcltyInfo?pageNo=1&numOfRows=1000&returnType=JSON&trnActvNm=%EC%9A%94%EB%A6%AC&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7e61e2f7fef0>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))"
-    },
-    "volunteer": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B552713/svc003/getYthVlntrActvtyPrgmInfo (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552713/svc003/getYthVlntrActvtyPrgmInfo?pageNo=1&numOfRows=1000&returnType=json&actvCtpvNm=%EC%84%9C%EC%9A%B8&prgrmNm=2026&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7e61e2f7cad0>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)')))"
-    },
-    "gov24": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)"
-    },
-    "vms1365": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: vms1365: no endpoint answered: GET failed after 3 tries: http://openapi.1365.go.kr/openapi/service/rest/VolunteerPartcptnService/getVltrSearchWordList (HTTPConnectionPool(host='openapi.1365.go.kr', port=80): Max retries exceeded wi | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000"
-    },
-    "bizinfo": {
-     "fetched": 0,
-     "kept": 0,
-     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/1421000/bizinfo/pblancBsnsService (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/bizinfo/pblancBsnsService?numOfRows=500&pageNo=1&dataType=json&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7e61e305af90>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)')))"
-    },
-    "kstartup": {
-     "fetched": 2,
-     "kept": 2,
-     "error": null
-    },
-    "allcon": {
-     "fetched": 77,
-     "kept": 71,
-     "error": null
-    },
-    "contestkorea": {
-     "fetched": 210,
-     "kept": 176,
-     "error": null
-    },
-    "thinkgood": {
-     "fetched": 212,
-     "kept": 184,
-     "error": null
-    },
-    "wevity": {
-     "fetched": 232,
-     "kept": 229,
-     "error": null
-    },
-    "linkareer": {
-     "fetched": 331,
-     "kept": 319,
-     "error": null
-    }
-   }
-  },
-  {
    "date": "2026-12-09",
    "sources": {
     "qnet": {
@@ -1046,6 +971,81 @@
     "linkareer": {
      "fetched": 337,
      "kept": 325,
+     "error": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "sources": {
+    "qnet": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B490007/qualExamSchd/getQualExamSchdList?numOfRows=50&pageNo=1&dataFormat=json&implYy=2026&qualgbCd=T&jmCd=7910&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7fd4635dd9d0>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))"
+    },
+    "kosaf": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: GET failed after 3 tries: https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000007668278&fileDetailSn=1&insertDataPrcus=N (HTTPSConnectionPool(host='www.data.go.kr', port=443): Max retries exceeded with url: /cmm/cmm/fileDownload.do?atchFileId=FILE_000000007668278&fileDetailSn=1&insertDataPrcus=N (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.data.go.kr', port=443) at 0x7fd463559ca0>, 'Connection to www.data.go.kr timed out. (connect timeout=90)')))"
+    },
+    "certi": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/1383000/YouthActivInfoCertiSrvc2/getCertiProgrmList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1383000/YouthActivInfoCertiSrvc2/getCertiProgrmList?pageNo=1&numOfRows=500&sido=%EC%84%9C%EC%9A%B8&sdate=20261223&edate=20270323&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7fd4635df530>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))"
+    },
+    "report": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B552713/svc002/getYthActvtyRprtPrgmTrFcltyInfo (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552713/svc002/getYthActvtyRprtPrgmTrFcltyInfo?pageNo=1&numOfRows=1000&returnType=JSON&trnActvNm=%EC%9A%94%EB%A6%AC&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7fd4635de9c0>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))"
+    },
+    "volunteer": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B552713/svc003/getYthVlntrActvtyPrgmInfo (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552713/svc003/getYthVlntrActvtyPrgmInfo?pageNo=1&numOfRows=1000&returnType=json&actvCtpvNm=%EC%84%9C%EC%9A%B8&prgrmNm=2026&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7fd46355bc20>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)')))"
+    },
+    "gov24": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)"
+    },
+    "vms1365": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: vms1365: no endpoint answered: GET failed after 3 tries: http://openapi.1365.go.kr/openapi/service/rest/VolunteerPartcptnService/getVltrSearchWordList (HTTPConnectionPool(host='openapi.1365.go.kr', port=80): Max retries exceeded wi | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000"
+    },
+    "bizinfo": {
+     "fetched": 0,
+     "kept": 0,
+     "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/1421000/bizinfo/pblancBsnsService (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/bizinfo/pblancBsnsService?numOfRows=500&pageNo=1&dataType=json&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7fd46355a060>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)')))"
+    },
+    "kstartup": {
+     "fetched": 6,
+     "kept": 6,
+     "error": null
+    },
+    "allcon": {
+     "fetched": 71,
+     "kept": 67,
+     "error": null
+    },
+    "contestkorea": {
+     "fetched": 237,
+     "kept": 198,
+     "error": null
+    },
+    "thinkgood": {
+     "fetched": 209,
+     "kept": 181,
+     "error": null
+    },
+    "wevity": {
+     "fetched": 213,
+     "kept": 210,
+     "error": null
+    },
+    "linkareer": {
+     "fetched": 340,
+     "kept": 327,
      "error": null
     }
    }
