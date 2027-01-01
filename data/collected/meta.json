@@ -1,55 +1,55 @@
 {
- "runDate": "2026-12-31",
+ "runDate": "2027-01-01",
  "sources": {
   "qnet": {
    "label": "큐넷 시험일정",
-   "fetched": 0,
-   "kept": 0,
-   "general": 0,
+   "fetched": 525,
+   "kept": 525,
+   "general": 185,
    "review": 0,
    "dropped": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B490007/qualExamSchd/getQualExamSchdList?numOfRows=50&pageNo=1&dataFormat=json&implYy=2026&qualgbCd=T&jmCd=7910&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f61324e6120>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))",
-   "seconds": 132.4
+   "error": null,
+   "seconds": 5.6
   },
   "kosaf": {
    "label": "한국장학재단 학자금지원정보",
-   "fetched": 0,
-   "kept": 0,
-   "general": 0,
-   "review": 0,
-   "dropped": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000007668278&fileDetailSn=1&insertDataPrcus=N (HTTPSConnectionPool(host='www.data.go.kr', port=443): Max retries exceeded with url: /cmm/cmm/fileDownload.do?atchFileId=FILE_000000007668278&fileDetailSn=1&insertDataPrcus=N (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.data.go.kr', port=443) at 0x7f613245c440>, 'Connection to www.data.go.kr timed out. (connect timeout=90)')))",
-   "seconds": 429.8
+   "fetched": 2657,
+   "kept": 2503,
+   "general": 2472,
+   "review": 146,
+   "dropped": 8,
+   "error": null,
+   "seconds": 13.2
   },
   "certi": {
    "label": "청소년활동 인증프로그램",
-   "fetched": 0,
-   "kept": 0,
-   "general": 0,
+   "fetched": 37,
+   "kept": 12,
+   "general": 12,
    "review": 0,
-   "dropped": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/1383000/YouthActivInfoCertiSrvc2/getCertiProgrmList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1383000/YouthActivInfoCertiSrvc2/getCertiProgrmList?pageNo=1&numOfRows=500&sido=%EC%84%9C%EC%9A%B8&sdate=20261231&edate=20270331&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f613026f110>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))",
-   "seconds": 132.3
+   "dropped": 25,
+   "error": null,
+   "seconds": 39.4
   },
   "report": {
    "label": "청소년활동 신고프로그램",
-   "fetched": 0,
+   "fetched": 19,
    "kept": 0,
    "general": 0,
-   "review": 0,
-   "dropped": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B552713/svc002/getYthActvtyRprtPrgmTrFcltyInfo (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552713/svc002/getYthActvtyRprtPrgmTrFcltyInfo?pageNo=1&numOfRows=1000&returnType=JSON&trnActvNm=%EC%9A%94%EB%A6%AC&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f61322efc80>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')))",
-   "seconds": 132.4
+   "review": 8,
+   "dropped": 11,
+   "error": null,
+   "seconds": 14.4
   },
   "volunteer": {
    "label": "청소년 자원봉사 (두볼)",
-   "fetched": 0,
-   "kept": 0,
-   "general": 0,
+   "fetched": 15,
+   "kept": 15,
+   "general": 2,
    "review": 0,
    "dropped": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/B552713/svc003/getYthVlntrActvtyPrgmInfo (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552713/svc003/getYthVlntrActvtyPrgmInfo?pageNo=1&numOfRows=1000&returnType=json&actvCtpvNm=%EC%84%9C%EC%9A%B8&prgrmNm=2026&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f61324e14c0>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)')))",
-   "seconds": 192.4
+   "error": null,
+   "seconds": 166.4
   },
   "gov24": {
    "label": "보조금24 공공서비스",
@@ -59,37 +59,37 @@
    "review": 0,
    "dropped": 0,
    "error": "RuntimeError: gov24: key not approved yet (serviceList: HTTP 401/403, code -4 등록되지 않은 인증키)",
-   "seconds": 7.2
+   "seconds": 7.6
   },
   "vms1365": {
    "label": "1365 자원봉사 (청소년 가능)",
-   "fetched": 0,
-   "kept": 0,
-   "general": 0,
-   "review": 0,
-   "dropped": 0,
-   "error": "RuntimeError: vms1365: no endpoint answered: GET failed after 3 tries: http://openapi.1365.go.kr/openapi/service/rest/VolunteerPartcptnService/getVltrSearchWordList (HTTPConnectionPool(host='openapi.1365.go.kr', port=80): Max retries exceeded wi | GET failed after 3 tries: https://apis.data.go.kr/1741000/volunteerPartcptnService/getVltrSearchWordList (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000",
-   "seconds": 384.8
-  },
-  "bizinfo": {
-   "label": "기업마당 창업 지원 (청년)",
-   "fetched": 0,
-   "kept": 0,
-   "general": 0,
-   "review": 0,
-   "dropped": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://apis.data.go.kr/1421000/bizinfo/pblancBsnsService (HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/bizinfo/pblancBsnsService?numOfRows=500&pageNo=1&dataType=json&serviceKey=*** (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f6130243920>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)')))",
-   "seconds": 192.4
-  },
-  "kstartup": {
-   "label": "K-Startup 창업 지원 (청소년·청년)",
-   "fetched": 4,
-   "kept": 4,
-   "general": 4,
+   "fetched": 2332,
+   "kept": 2332,
+   "general": 2094,
    "review": 0,
    "dropped": 0,
    "error": null,
-   "seconds": 76.8
+   "seconds": 2.8
+  },
+  "bizinfo": {
+   "label": "기업마당 창업 지원 (청년)",
+   "fetched": 9,
+   "kept": 9,
+   "general": 9,
+   "review": 0,
+   "dropped": 0,
+   "error": null,
+   "seconds": 10.4
+  },
+  "kstartup": {
+   "label": "K-Startup 창업 지원 (청소년·청년)",
+   "fetched": 0,
+   "kept": 0,
+   "general": 0,
+   "review": 0,
+   "dropped": 0,
+   "error": null,
+   "seconds": 6.4
   },
   "allcon": {
    "label": "올콘 공모전",
@@ -99,72 +99,73 @@
    "review": 1,
    "dropped": 0,
    "error": null,
-   "seconds": 35.2
+   "seconds": 31.5
   },
   "contestkorea": {
    "label": "콘테스트코리아 공모전",
-   "fetched": 259,
-   "kept": 209,
-   "general": 209,
-   "review": 50,
+   "fetched": 187,
+   "kept": 155,
+   "general": 155,
+   "review": 32,
    "dropped": 0,
    "error": null,
-   "seconds": 15.6
+   "seconds": 15.7
   },
   "thinkgood": {
    "label": "씽굿 공모전",
-   "fetched": 223,
-   "kept": 183,
-   "general": 183,
-   "review": 39,
+   "fetched": 187,
+   "kept": 152,
+   "general": 152,
+   "review": 34,
    "dropped": 1,
    "error": null,
-   "seconds": 29.9
+   "seconds": 31.6
   },
   "wevity": {
    "label": "위비티 공모전",
-   "fetched": 255,
-   "kept": 249,
-   "general": 248,
-   "review": 5,
+   "fetched": 208,
+   "kept": 203,
+   "general": 202,
+   "review": 4,
    "dropped": 1,
    "error": null,
-   "seconds": 30.4
+   "seconds": 24.4
   },
   "linkareer": {
    "label": "링커리어 공모전",
-   "fetched": 372,
-   "kept": 352,
-   "general": 352,
-   "review": 19,
-   "dropped": 1,
+   "fetched": 297,
+   "kept": 286,
+   "general": 286,
+   "review": 11,
+   "dropped": 0,
    "error": null,
-   "seconds": 26.7
+   "seconds": 22.8
   }
  },
- "total": 4916,
- "review": 114,
+ "total": 5964,
+ "review": 236,
  "jev": {
-  "requests": 76,
-  "ok": 76,
+  "requests": 2008,
+  "ok": 2008,
   "retries": 0,
   "errors": {},
   "latencyMs": {
-   "p50": 35,
-   "p95": 82,
-   "mean": 41
+   "p50": 52,
+   "p95": 90,
+   "mean": 56
   },
-  "inputTokens": 38208,
-  "costUsd": 0.001605,
+  "inputTokens": 1118048,
+  "costUsd": 0.046958,
   "models": {
-   "jev-1.14.0": 76
+   "jev-1.14.0": 2008
   },
-  "asked": 76,
+  "asked": 2008,
   "failed": 0,
-  "cached": 1101,
+  "cached": 4529,
   "outcomes": {
-   "agreed": 1169,
-   "rescued": 8
+   "agreed": 6523,
+   "dropped": 8,
+   "rescued": 6
   }
  }
 }
